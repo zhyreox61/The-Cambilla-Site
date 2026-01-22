@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Cambilla | Best Discord Voice Joiner</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: #0c0c0c; /* Solara Deep Black */
+            color: #ffffff;
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .gradient-text {
+            background: linear-gradient(180deg, #fff 0%, #888 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .btn-main {
+            background: #ffffff;
+            color: #000000;
+            font-weight: 800;
+            transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .btn-main:hover {
+            background: #e5e5e5;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(255,255,255,0.1);
+        }
+        .btn-discord {
+            background: #161616;
+            border: 1px solid #222;
+            color: #fff;
+            transition: all 0.2s;
+        }
+        .btn-discord:hover {
+            background: #1c1c1c;
+            border-color: #333;
+        }
+        .feature-card {
+            background: #111111;
+            border: 1px solid #1a1a1a;
+            border-radius: 20px;
+        }
+        .faq-item {
+            background: #111111;
+            border: 1px solid #1a1a1a;
+            border-radius: 12px;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <nav class="flex justify-between items-center px-8 py-10 max-w-7xl mx-auto">
+        <div class="text-2xl font-black tracking-tighter uppercase italic">The Cambilla</div>
+        <div class="hidden md:flex space-x-10 text-[11px] font-bold uppercase tracking-[0.2em] text-gray-500">
+            <a href="#features" class="hover:text-white transition">Features</a>
+            <a href="#faq" class="hover:text-white transition">FAQ</a>
+            <a href="#" class="hover:text-white transition">Discord</a>
+        </div>
+        <div>
+            <a href="#download" class="btn-main px-8 py-3 rounded-full text-[11px] tracking-widest">DOWNLOAD</a>
+        </div>
+    </nav>
+
+    <section class="max-w-5xl mx-auto px-6 pt-20 pb-32 text-center">
+        <h1 class="text-6xl md:text-8xl font-black mb-8 gradient-text tracking-tighter leading-tight">
+            The First & Best <br> Voice Joiner.
+        </h1>
+        <p class="text-gray-500 text-lg md:text-xl mb-12 max-w-2xl mx-auto font-medium">
+            The Cambilla provides the most stable external engine for Discord automation. 
+            Highly optimized, fully undetectable, and built for speed.
+        </p>
+
+        <div id="download" class="flex flex-col md:flex-row items-center justify-center gap-4">
+            <button class="btn-main w-full md:w-72 py-6 rounded-2xl text-xl flex items-center justify-center gap-3">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+                DOWNLOAD NOW
+            </button>
+            <button class="btn-discord w-full md:w-72 py-6 rounded-2xl text-xl font-bold">
+                JOIN DISCORD
+            </button>
+        </div>
+        <p class="mt-8 text-[11px] text-gray-700 font-bold uppercase tracking-[0.3em]">Last Updated: Jan 2026</p>
+    </section>
+
+    <section id="features" class="max-w-7xl mx-auto px-6 py-24 border-t border-white/5">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="feature-card p-10">
+                <h3 class="text-2xl font-black mb-4 uppercase italic">Performance</h3>
+                <p class="text-gray-500 leading-relaxed">Highly optimized backend ensuring your PC runs smooth while managing hundreds of accounts.</p>
+            </div>
+            <div class="feature-card p-10">
+                <h3 class="text-2xl font-black mb-4 uppercase italic">Safety</h3>
+                <p class="text-gray-500 leading-relaxed">Advanced external engine that bypasses modern detection systems with zero footprint.</p>
+            </div>
+            <div class="feature-card p-10">
+                <h3 class="text-2xl font-black mb-4 uppercase italic">Support</h3>
+                <p class="text-gray-500 leading-relaxed">24/7 dedicated support through our community channels and automatic updates.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="max-w-4xl mx-auto px-6 py-24">
+        <h2 class="text-4xl font-black mb-12 text-center uppercase tracking-tighter italic">Frequently Asked Questions</h2>
+        <div class="space-y-4 text-left">
+            <div class="faq-item">
+                <h4 class="font-bold mb-2">What is the official Discord?</h4>
+                <p class="text-sm text-gray-500 font-medium">You can find our latest community links in the footer or by clicking the Discord button above.</p>
+            </div>
+            <div class="faq-item">
+                <h4 class="font-bold mb-2">Is The Cambilla free?</h4>
+                <p class="text-sm text-gray-500 font-medium">Yes, the core version of The Cambilla is completely free for all users.</p>
+            </div>
+            <div class="faq-item">
+                <h4 class="font-bold mb-2">Does this support Windows 11?</h4>
+                <p class="text-sm text-gray-500 font-medium">Fully compatible with both Windows 10 and 11 (64-bit).</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-20 border-t border-white/5 text-center">
+        <div class="text-sm font-black uppercase italic mb-4">The Cambilla</div>
+        <p class="text-[10px] text-gray-600 font-bold uppercase tracking-widest leading-loose">
+            &copy; 2026 CMD SOFTWORKS. ALL RIGHTS RESERVED. <br>
+            NOT AFFILIATED WITH DISCORD INC.
+        </p>
+    </footer>
+
+</body>
+</html>
